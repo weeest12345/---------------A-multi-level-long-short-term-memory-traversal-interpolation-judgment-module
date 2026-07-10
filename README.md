@@ -18,6 +18,7 @@ lagrange/lagrange_fir_interp order=1, up=2, down=1 - 2.5.5.9.9.7.py
 外侧为最初实现，lagrange内部文件夹为细化实现，核心文件为上述lagrange_fir_interp97175 (1) (2).py
 lagrange/lagrange_fir_interp order=1, up=2, down=1 - 2.5.5.9.9.7.py
 
+代码实现理论推导：请关注：多级长短期记忆遍历插值判断模块理论推导.pdf文件
 
 其他实现：
 # 信号处理系统
